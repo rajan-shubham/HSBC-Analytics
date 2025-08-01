@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+pandas
+numpy
+python-multipart
+python-jose[cryptography]
+passlib[bcrypt]
+pymongo
+python-dotenv>=1.0.0
